@@ -2,7 +2,7 @@
 
 Four Fridays: 2026-11-20, 11-27, 12-04, 12-11.
 
-This scaffold contains **no calculated scientific results** and **no pseudopotential files**.
+The original starter archive ships without pseudopotentials. This prepared Lab 0 workspace includes the QE-SSP graphene inputs and carbon pseudopotential under `runs/graphene/`. See `docs/pseudopotential-sha256.txt` for the verified hash. The convergence manifest records eight prepared inputs with status `NOT_RUN`.
 Real outputs must come from an actual installation of Quantum ESPRESSO.
 
 ## Install / prepare
