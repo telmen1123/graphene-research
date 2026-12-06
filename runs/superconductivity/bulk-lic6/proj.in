@@ -1,0 +1,1 @@
+&PROJWFC prefix='lic6', outdir='./tmp', lsym=.false., filproj='lic6.proj' /

@@ -1,0 +1,35 @@
+&CONTROL
+ calculation = 'bands',
+ prefix = 'lic6', pseudo_dir = '../pseudo', outdir = './tmp',
+ disk_io = 'low', verbosity = 'high',
+/
+&SYSTEM
+ ibrav = 0, nat = 7, ntyp = 2,
+ ecutwfc = 65, ecutrho = 260,
+ occupations = 'smearing', smearing = 'mv', degauss = 0.02,
+ nbnd = 24,
+/
+&ELECTRONS
+ conv_thr = 1.0d-9, mixing_beta = 0.3,
+/
+ATOMIC_SPECIES
+C 12.011 C.pz-hgh.UPF
+Li 6.94 Li.pz-hgh.UPF
+CELL_PARAMETERS angstrom
+4.260000000000 0.0 0.0
+-2.130000000000 3.689268220122 0.0
+0.0 0.0 20.000000000000
+ATOMIC_POSITIONS crystal
+C 0.333333333333 0.000000000000 0.500000000000
+C 0.333333333333 0.333333333333 0.500000000000
+C 0.000000000000 0.333333333333 0.500000000000
+C 0.666666666667 0.000000000000 0.500000000000
+C 0.666666666667 0.666666666667 0.500000000000
+C 0.000000000000 0.666666666667 0.500000000000
+Li 0.0 0.0 0.591500000000
+K_POINTS crystal_b
+4
+0.0 0.0 0.0 24
+0.5 0.0 0.0 24
+0.333333333333 0.333333333333 0.0 24
+0.0 0.0 0.0 1

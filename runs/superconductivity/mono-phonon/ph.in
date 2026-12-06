@@ -1,0 +1,4 @@
+LiC6 monolayer Gamma phonons
+&INPUTPH prefix='lic6', outdir='./tmp', tr2_ph=1.0d-14,
+ ldisp=.false., fildyn='lic6.gamma.dyn' /
+0.0 0.0 0.0

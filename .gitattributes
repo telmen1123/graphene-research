@@ -1,0 +1,3 @@
+# Preserve bytes used by the LiC6 input checksums across platforms.
+/runs/superconductivity/**/*.UPF -text
+/runs/superconductivity/**/*.in -text whitespace=cr-at-eol

@@ -1,0 +1,1 @@
+&BANDS prefix='lic6', outdir='./tmp', filband='lic6.bands.dat', lsym=.false. /

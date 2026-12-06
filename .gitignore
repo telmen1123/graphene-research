@@ -12,3 +12,10 @@ runs/**/tmp/
 *.out
 .env.*
 *.pem
+/runs/superconductivity/**/tmp/
+/runs/superconductivity/**/*.proj*
+/runs/superconductivity/**/*.dat*
+/runs/superconductivity/**/*.dos
+/runs/superconductivity/**/*.dyn*
+__pycache__/
+.pytest_cache/
