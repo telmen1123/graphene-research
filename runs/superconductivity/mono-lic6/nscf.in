@@ -11,6 +11,7 @@
 /
 &ELECTRONS
  conv_thr = 1.0d-9, mixing_beta = 0.3,
+ diago_thr_init = 1.0d-7,
 /
 ATOMIC_SPECIES
 C 12.011 C.pz-hgh.UPF

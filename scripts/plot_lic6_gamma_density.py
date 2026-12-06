@@ -51,7 +51,7 @@ def main():
         ax.axvline(1.83, color="#a7562a", ls="--", label="Li plane")
         ax.set(title=f"{name} · Γ band {band}", xlabel="z relative to graphene (Å)",
                xlim=(-2, 2) if name == "bulk-lic6" else (-8, 8))
-        print(f"{name}: Γ band {band}, sampled density maximum at z = {z[planar.argmax()]:.3f} Å")
+        print(f"{name}: Gamma band {band}, sampled density maximum at z = {z[planar.argmax()]:.3f} angstrom")
     axes[0].set_ylabel("Normalized planar density (Å⁻¹)")
     axes[1].legend(frameon=False)
     fig.savefig(RESULTS / "lic6-gamma-planar-density.png", dpi=180)

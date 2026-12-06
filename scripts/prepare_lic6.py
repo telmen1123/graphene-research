@@ -23,11 +23,12 @@ def uniform_grid(mesh):
     return "K_POINTS automatic\n" + " ".join(map(str, mesh)) + " 0 0 0\n"
 
 
-def pw_input(calculation, a, c, k_points):
+def pw_input(calculation, a, c, k_points, diago_threshold=None):
     positions = "\n".join(f"C {x / 3:.12f} {y / 3:.12f} 0.500000000000"
                           for x, y in CARBON)
     lithium_z = (0.5 + 1.83 / c) % 1
     bands = "" if calculation == "scf" else " nbnd = 24,\n"
+    threshold = "" if diago_threshold is None else f" diago_thr_init = {diago_threshold},\n"
     return f"""&CONTROL
  calculation = '{calculation}',
  prefix = 'lic6', pseudo_dir = '../pseudo', outdir = './tmp',
@@ -40,7 +41,7 @@ def pw_input(calculation, a, c, k_points):
 {bands}/
 &ELECTRONS
  conv_thr = 1.0d-9, mixing_beta = 0.3,
-/
+{threshold}/
 ATOMIC_SPECIES
 C 12.011 C.pz-hgh.UPF
 Li 6.94 Li.pz-hgh.UPF
@@ -68,7 +69,8 @@ def main():
         inputs = {
             "scf.in": pw_input("scf", a, c, uniform_grid(scf)),
             "bands.in": pw_input("bands", a, c, BAND_PATH),
-            "nscf.in": pw_input("nscf", a, c, uniform_grid(dos)),
+            "nscf.in": pw_input("nscf", a, c, uniform_grid(dos),
+                                diago_threshold="1.0d-7" if name == "mono-lic6" else None),
             "bands_pp.in": "&BANDS prefix='lic6', outdir='./tmp', filband='lic6.bands.dat', lsym=.false. /\n",
             "proj.in": "&PROJWFC prefix='lic6', outdir='./tmp', lsym=.false., filproj='lic6.proj' /\n",
             "dos.in": "&DOS prefix='lic6', outdir='./tmp', fildos='lic6.dos', DeltaE=0.02 /\n",

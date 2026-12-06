@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 
 import numpy as np
 
-from plot_lic6 import NUMBER, RESULTS, RUNS, SYSTEMS, load_system, plt, require_output
+from plot_lic6 import NUMBER, RESULTS, RUNS, SYSTEMS, load_bands, plt, require_output
 
 RY_TO_EV = 13.605693122994
 
@@ -38,7 +38,10 @@ def main():
     RESULTS.mkdir(parents=True, exist_ok=True)
     for name, ax in zip(SYSTEMS, axes):
         folder = RUNS / name
-        fermi, _, bands = load_system(folder)
+        scf = require_output(folder, "scf")
+        require_output(folder, "bands_pp")
+        fermi = float(re.findall(rf"the Fermi energy is\s+({NUMBER})", scf)[-1])
+        bands = load_bands(folder)
         coordinates, energies, weights = load_projection(folder, fermi)
         distance = np.r_[0, np.cumsum(np.linalg.norm(np.diff(coordinates, axis=0), axis=1))]
         energy_reference = np.column_stack([band[:, 1] for band in bands]) - fermi

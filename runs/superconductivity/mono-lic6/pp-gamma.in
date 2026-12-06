@@ -1,0 +1,8 @@
+&INPUTPP
+ prefix='lic6', outdir='./tmp/band-state', filplot='./tmp/il-gamma.pp',
+ plot_num=7, kpoint=1, kband=15,
+/
+&PLOT
+ nfile=1, filepp(1)='./tmp/il-gamma.pp', weight(1)=1,
+ iflag=3, output_format=6, fileout='./tmp/il-gamma.cube',
+/
