@@ -1,0 +1,109 @@
+{
+  "intent": "preparation_only_not_executed",
+  "runs": [
+    {
+      "name": "ecut_ecut30_k12",
+      "input": "experiments\\convergence\\ecut_ecut30_k12\\scf.in",
+      "ecutwfc_Ry": 30,
+      "ecutrho_Ry": 240,
+      "kmesh": [
+        12,
+        12,
+        1
+      ],
+      "input_sha256": "0b735aa85f342b281d43cd09774d4c15d2725ff3d8366f4263bb279e626f8f82",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "ecut_ecut40_k12",
+      "input": "experiments\\convergence\\ecut_ecut40_k12\\scf.in",
+      "ecutwfc_Ry": 40,
+      "ecutrho_Ry": 320,
+      "kmesh": [
+        12,
+        12,
+        1
+      ],
+      "input_sha256": "577f843e4b0ede073e117523724ded6c96edb685466375fb345df1830adfe4a3",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "ecut_ecut50_k12",
+      "input": "experiments\\convergence\\ecut_ecut50_k12\\scf.in",
+      "ecutwfc_Ry": 50,
+      "ecutrho_Ry": 400,
+      "kmesh": [
+        12,
+        12,
+        1
+      ],
+      "input_sha256": "4710205cba91d468c3abea3e33c837eff5d8e6b89eb2e6835cbe451b062dab0d",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "ecut_ecut60_k12",
+      "input": "experiments\\convergence\\ecut_ecut60_k12\\scf.in",
+      "ecutwfc_Ry": 60,
+      "ecutrho_Ry": 480,
+      "kmesh": [
+        12,
+        12,
+        1
+      ],
+      "input_sha256": "3a8c700080e3ca13405134145d917c5bbc372692a86eb0cc2c4f5f0309b4f836",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "kmesh_ecut50_k6",
+      "input": "experiments\\convergence\\kmesh_ecut50_k6\\scf.in",
+      "ecutwfc_Ry": 50,
+      "ecutrho_Ry": 400,
+      "kmesh": [
+        6,
+        6,
+        1
+      ],
+      "input_sha256": "8d292124c86750e58a746663e994e1a21f1b954cd9a25fd206dcc8e1356dae5c",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "kmesh_ecut50_k12",
+      "input": "experiments\\convergence\\kmesh_ecut50_k12\\scf.in",
+      "ecutwfc_Ry": 50,
+      "ecutrho_Ry": 400,
+      "kmesh": [
+        12,
+        12,
+        1
+      ],
+      "input_sha256": "4710205cba91d468c3abea3e33c837eff5d8e6b89eb2e6835cbe451b062dab0d",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "kmesh_ecut50_k18",
+      "input": "experiments\\convergence\\kmesh_ecut50_k18\\scf.in",
+      "ecutwfc_Ry": 50,
+      "ecutrho_Ry": 400,
+      "kmesh": [
+        18,
+        18,
+        1
+      ],
+      "input_sha256": "fae899931d885b9b9bcf6e94b50b079447cb0234f0eed08e088037ccceb71447",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "kmesh_ecut50_k24",
+      "input": "experiments\\convergence\\kmesh_ecut50_k24\\scf.in",
+      "ecutwfc_Ry": 50,
+      "ecutrho_Ry": 400,
+      "kmesh": [
+        24,
+        24,
+        1
+      ],
+      "input_sha256": "9c76ed6b619350f4240eecb6b045d05be343bdce1c6e30004e9aef56e0caf64c",
+      "status": "NOT_RUN"
+    }
+  ]
+}

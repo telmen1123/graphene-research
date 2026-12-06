@@ -1,0 +1,14 @@
+# QE outputs and scratch
+runs/**/tmp/
+*.save/
+*.wfc*
+*.mix*
+# Large raw outputs may be archived separately; preserve references and hashes
+.DS_Store
+.env
+*.key
+/references/
+/runs/**/reference/
+*.out
+.env.*
+*.pem

@@ -1,0 +1,9 @@
+test,ecutwfc_Ry,ecutrho_Ry,kmesh,criterion,status,energy_Ry,evidence_path
+cutoff,30,240,12x12x1,total_energy,planned,,
+cutoff,40,320,12x12x1,total_energy,planned,,
+cutoff,50,400,12x12x1,total_energy,planned,,
+cutoff,60,480,12x12x1,total_energy,planned,,
+kpoint,50,400,6x6x1,total_energy,planned,,
+kpoint,50,400,12x12x1,total_energy,planned,,
+kpoint,50,400,18x18x1,total_energy,planned,,
+kpoint,50,400,24x24x1,total_energy,planned,,
