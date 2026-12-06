@@ -2,6 +2,7 @@
 
 | Deliverable | Evidence |
 | --- | --- |
+| Python and Conda | Conda 26.9.4 and Python 3.11.18 verified. NumPy, Matplotlib, pandas, pytest, and pymatgen imports passed in the workspace-local `graphene-qe` environment. |
 | Quantum ESPRESSO | Windows build 7.5. The PWSCF, BANDS, and DOS programs each printed their version banner. Executables are in `../.lab0-tools/qe/bin/` as `pw.exe`, `bands.exe`, and `dos.exe`. |
 | OpenClaw agent | `openclaw agents list --bindings` listed the dedicated `graphene` workspace. Its Telegram account binding is `telegram:graphene`. |
 | Research skills | `openclaw skills check --agent graphene` showed `graphene-research`, `dft-qe`, and `pymatgen-structure` as ready and visible. |
